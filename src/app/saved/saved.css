@@ -1,0 +1,51 @@
+.saved-container {
+  padding: 40px;
+}
+
+.saved-container h1 {
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.trip-card {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  margin-bottom: 20px;
+}
+
+.image-box {
+  position: relative;
+  width: 100%;
+  height: 180px;
+}
+
+.trip-content {
+  padding: 15px;
+}
+
+.trip-content h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.unsave-btn {
+  width: 100%;
+  border: none;
+  background: #ff4d6d;
+  color: white;
+  padding: 8px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.unsave-btn:hover {
+  background: #e63956;
+}
+
+.empty-text {
+  margin: 20px;
+  color: #777;
+}

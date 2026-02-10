@@ -1,0 +1,124 @@
+.details-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* TITLE */
+.details-container h1 {
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+/* HERO IMAGE */
+.details-container img {
+   width: 100%;
+  height: 260px;   /* reduced height */
+  border-radius: 16px;
+  object-fit: cover;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+/* DESCRIPTION */
+.description {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+/* INFO STRIP */
+.info {
+  display: flex;
+  gap: 30px;
+  background: #ffffff;
+  padding: 14px 18px;
+  border-radius: 12px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.05);
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+/* SECTION HEADINGS */
+.details-container h3 {
+  margin-top: 28px;
+  margin-bottom: 10px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+/* LISTS */
+.details-container ul {
+  padding-left: 18px;
+  margin: 0;
+}
+
+.details-container li {
+  margin-bottom: 8px;
+  color: #444;
+}
+
+/* HIGHLIGHTS MARKER */
+.details-container ul li::marker {
+  color: #ff7a18;
+}
+
+/* ITINERARY CARD */
+.details-container ul:nth-of-type(2) {
+  background: #ffffff;
+  padding: 16px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+/* INTEREST TAGS */
+.details-container ul:nth-of-type(3) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+}
+
+.details-container ul:nth-of-type(3) li {
+  background: #fff3e8;
+  color: #ff7a18;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* SAVE BUTTON */
+.save {
+  margin-top: 30px;
+  width: 100%;
+  border: none;
+  padding: 14px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #ff7a18, #ff4b5c);
+  color: white;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  box-shadow: 0 8px 18px rgba(255, 122, 24, 0.3);
+  transition: 0.2s ease;
+}
+
+.save:hover {
+  transform: translateY(-2px);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .details-container {
+    padding: 16px;
+  }
+
+  .info {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

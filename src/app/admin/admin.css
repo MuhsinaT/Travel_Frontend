@@ -1,0 +1,101 @@
+/* ADMIN DASHBOARD HEADER */
+.trips-container h1 {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.subtitle {
+  margin-bottom: 20px;
+  color: #666;
+}
+
+/* ADMIN ACTION BAR */
+.admin-action {
+  margin-bottom: 25px;
+}
+
+.admin-btn {
+  background: linear-gradient(135deg, #ff7a18, #ff4b5c);
+  border: none;
+  padding: 10px 18px;
+  border-radius: 20px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.admin-btn:hover {
+  opacity: 0.9;
+}
+
+/* ADMIN CARD ACTIONS */
+.admin-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.edit-btn {
+  flex: 1;
+  border: none;
+  padding: 8px;
+  border-radius: 8px;
+  background: #f47859;
+  color: white;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.delete-btn {
+  flex: 1;
+  border: none;
+  padding: 8px;
+  border-radius: 8px;
+  background: #dc3545;
+  color: white;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.edit-btn:hover {
+  background: #fd7d53;
+}
+
+.delete-btn:hover {
+  background: #bb2d3b;
+}
+
+/* MODAL FORM IMPROVEMENTS */
+.modal-content {
+  border-radius: 14px;
+}
+
+.modal-header {
+  border-bottom: 1px solid #eee;
+}
+
+.modal-footer {
+  border-top: 1px solid #eee;
+}
+
+.modal-body input,
+.modal-body textarea {
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.modal-body textarea {
+  min-height: 90px;
+}
+
+/* CARD ALIGNMENT INSIDE ADMIN */
+.trip-card .trip-content p {
+  margin: 0;
+  font-size: 14px;
+  color: #555;
+}
+
+/* IMAGE HEIGHT FOR ADMIN CARDS */
+.trip-card .image-box {
+  height: 150px;
+}
